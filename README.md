@@ -10,7 +10,7 @@ IoT Kit App is an Android application (Java/Kotlin) designed to interface with I
 
 ---
 
-## ✨ Features
+## Features
 
 - Connect to IoT hardware over network/Bluetooth
 - Send control commands to devices
@@ -19,13 +19,13 @@ IoT Kit App is an Android application (Java/Kotlin) designed to interface with I
 
 ---
 
-## 📱 Download
+## Download
 
 > APK available in [Releases](https://github.com/naman-uwoogh/iot-kit-app/releases/tag/aok)
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - Android device (API 21+)
@@ -37,17 +37,6 @@ IoT Kit App is an Android application (Java/Kotlin) designed to interface with I
 git clone https://github.com/naman-uwoogh/iot-kit-app.git
 cd iot-kit-app
 ```
-
-
-
-## 🛣️ Roadmap
-
-- [ ] MQTT protocol support
-- [ ] Real-time sensor data dashboard
-- [ ] Multiple device management
-- [ ] Push notifications on threshold alerts
-
----
 
 ## 🤝 Contributing
 
